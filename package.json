@@ -1,0 +1,1 @@
+{"name":"contact-management-api","version":"1.0.0","description":"Simple contact management REST API with JSON file DB and a static HTML/CSS frontend","main":"server.js","scripts":{"start":"node server.js"},"keywords":[],"author":"","license":"MIT","dependencies":{"express":"^4.21.2"}}

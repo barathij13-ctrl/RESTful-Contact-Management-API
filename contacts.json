@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1696510000000",
+    "name": "Alice Doe",
+    "email": "alice@example.com",
+    "phone": "+91-9000000000",
+    "company": "Acme"
+  },
+  {
+    "id": "1759747671082",
+    "name": "Rengaraj",
+    "email": "example@gmail.com",
+    "phone": "1234567890",
+    "company": "SBM"
+  },
+  {
+    "id": "1759747696204",
+    "name": "Madhih",
+    "email": "example@gmail.com",
+    "phone": "0987654321",
+    "company": "Madhih"
+  }
+]
